@@ -1,0 +1,31 @@
+{
+  "_readme": "Single source of truth for every URL on the site. Use null when no genuine, working URL exists; the UI omits the button. Run `npm run check:links` before deploying.",
+  "profiles": {
+    "email": "nikhilbhomlekar19@gmail.com",
+    "linkedin": "https://linkedin.com/in/nikhil-bhomlekar",
+    "github": null
+  },
+  "verification": {
+    "nexvia": "https://www.nexviatechnologies.in/verify"
+  },
+  "projects": {
+    "customer-360": {
+      "github": null,
+      "demo": "https://customer360-attribution-ddfq9jc38xs5pmjdsgrx7f.streamlit.app/",
+      "api": null,
+      "docs": null
+    },
+    "fraud-anomaly": {
+      "github": null,
+      "demo": "https://fraud-anomaly-detection-azeitxuwc2vogywvnbqrqz.streamlit.app/",
+      "api": null,
+      "docs": null
+    },
+    "enterprise-bi-suite": {
+      "github": null,
+      "demo": null,
+      "api": null,
+      "docs": null
+    }
+  }
+}
